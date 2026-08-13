@@ -1,4 +1,4 @@
-Radical Reset
+Radical Reset 
 America was once the big brother we all wished we had. America had principles and resources.
 A republic, and America is a republic, means everyone has equal rights and the freedom to do the best they can with them. America somehow was hijacked by a flawed form of democracy, and we find ourselves in a very sorry state because of this, which is now self-evident.
 John Adams accurately stated the following about democracy:
